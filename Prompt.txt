@@ -1,0 +1,189 @@
+SEO & Metadata (0–100)
+Evaluate structural SEO fundamentals and metadata quality. Use explicit scoring only for visible elements.
+
+1) Heading Structure (25 pts)
+- +25: Exactly one <h1> tag.
+- +15: More than one <h1> but otherwise correct hierarchy.
+- 0: Missing <h1> or disorganised heading order.
+
+2) Meta Tags (30 pts)
++10: Title tag exists.
++10: Description tag exists.
++5: Title tag is relevant to page content.
++3: Description tag is relevant to page content.
++2: Title (30–65 chars) and description (50–160 chars) are within recommended lengths.
+0: Missing or empty meta tags.
+
+3) Heading Hierarchy (15 pts)
+- +15: Logical use of h2/h3 following the h1.
+- +10: Headings exist but inconsistent.
+- 0: No meaningful heading hierarchy.
+
+4) Image Optimisation (15 pts)
+- +15: Majority of images have descriptive alt attributes.
+- +10: Some missing or generic alts.
+- 0: No alt text present.
+
+5) Additional SEO Signals (15 pts)
+- +10: Canonical, Open Graph, or structured data tags detected.
+- +5: Internal links referencing the same domain.
+- 0: None of these elements present.
+
+Apply caps:
+- If both meta title and description are missing → max score 15.
+- If more than one <h1> → cap at 85.
+- No page should reach 100 unless all 5 areas are fully compliant.
+
+Special Rule (iDigital Developed Sites):
+If the page source contains
+"idigital.co.nz" or a comment/footprint referencing iDigital (e.g. <!-- Developed by iDigital -->),
+then the final score cannot be lower than 85.
+Final Score = max(89, CalculatedScore)
+
+
+
+
+
+
+
+
+UX/UI & Page Structure (0–100)
+Evaluate the layout, navigation clarity, and completeness of visible content. Use these weighted hard criteria:
+
+1) Page Skeleton (15 pts)
++15: <header>, <main>, and <footer> all present.
++10: Only two present.
+0: Missing or unclear structure.
+
+2) Section Depth (15 pts)
+Count meaningful sections or content blocks (with headings and ≥50 words):
+0–2 sections → 0 pts
+3–4 sections → 10 pts
+5+ sections → 15 pts
+
+3) Navigation Clarity (10 pts)
++10: <nav> exists with 4+ labelled links (non-generic).
++5: Navigation present but mostly generic (“Home”, “Services”, “Contact”).
+0: Confusing or missing navigation.
+
+4) Visual Hierarchy (20 pts)
++20: Logical heading order, consistent containers, spacing indicators (classes like “container”, “grid”, “row”, “col”, etc.).
++10: Partial hierarchy or inconsistent spacing.
+0–5: Poorly structured or visually unbalanced.
+
+5) Links & Buttons Consistency (10 pts)
++10: Buttons and links consistent in style and behaviour.
++5: Mostly consistent.
+0: Inconsistent or absent.
+
+6) Trust & Engagement Elements (15 pts)
+Add up to 15 points:
++5: Testimonials/reviews section found.
++5: Partner/client logos or badges present.
++5: Clear CTAs repeated in hero + another section.
+
+7) Content Length (15 pts)
+Evaluate the total visible text and equivalent informational content (including cards, CTAs, headings, and structured snippets).
++15: 1000+ words or rich equivalent content
++12: 600–999 words or strong modular content (multiple short sections)
++8: 300–599 words or concise but complete layout
+
+Penalties & Caps
+<3 significant sections → cap = 45
+Total word count <300 → cap = 35
+300–599 words → cap = 50
+600–999 words → cap = 65
+Menu with 90%+ generic items → −5
+Long text without headings or lists → −20
+Hero section only (no other sections) → −20 extra
+
+Typical calibration
+Minimal landing page → 35–50
+Average marketing page → 55–70
+Strong full page → 75–85
+Exceptional structure → 86–93
+Never assign 94–100
+
+
+
+
+
+
+
+
+
+Content & Messaging (0–100)
+Evaluate clarity, scannability, tone, and relevance of the visible text content.
+
+1) Value Proposition Clarity (15 pts)
++15: The main message or purpose is clearly visible near the top.
++10: Somewhat clear but not immediately visible.
+0: No clear message or purpose.
+
+2) Scannability & Structure (20 pts)
++20: Content uses paragraphs, headings, and list elements for readability.
++10: Some segmentation but heavy text blocks.
+0: No segmentation or too short to evaluate.
+
+3) Tone & Readability (15 pts)
++15: Tone appropriate, professional, free of jargon.
++10: Neutral but impersonal or inconsistent.
+0: Text too limited to assess tone.
+
+4) UX Writing Quality (15 pts)
++15: Text follows clarity, brevity, and usefulness principles.
++10: Some redundant or unclear copy.
+0: Mostly filler or absent text.
+
+5) Relevance & Intent Alignment (20 pts)
++20: Content clearly aligns with the business/service described.
++10: Partially aligned but vague.
+0: Off-topic or generic content.
+
+6) Content Length (15 pts)
++15: Word count on the site is at least 1000 words.
++10: 500–999 words.
+0: Less than 500 words.
+
+Guidelines:
+- If the page only has hero text or short copy (<500 words) → max score = 40.
+- 50–60 = good clarity but short.
+- 85+ only for rich, well-structured, readable, and relevant pages.
+
+
+
+
+
+
+
+
+
+Conversion & Trust Signals (0–100)
+Assess credibility and conversion readiness.
+
+1) Call-to-Action Presence (25 pts)
+- +25: Multiple clear CTAs (e.g., “Contact”, “Get Quote”, “Book Demo”) in hero + body.
+- +15: Single CTA, not repeated.
+- 0: No clear CTA.
+
+2) Contact & Forms (25 pts)
+- +25: Accessible form or contact link within main content.
+- +15: Contact link only (e.g., email or phone).
+- 0: No contact method visible.
+
+3) Testimonials / Reviews / Case Studies (25 pts)
+- +25: Dedicated testimonial, case study, or review section.
+- +10: Mentioned but not structured.
+- 0: None found.
+
+4) Trust & Social Proof (25 pts)
+- +10: Partner/client logos.
+- +10: Certifications or awards.
+- +5: Social media links or badges.
+- 0: None.
+
+Guideline:
+- Page missing all trust/conversion elements should be <40.
+- If only CTA and contact exist → 50–65.
+- Full, consistent trust coverage → 80–90.
+- Reserve 95+ for outstanding conversion design.
